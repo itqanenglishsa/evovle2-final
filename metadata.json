@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix مِنهَج — الملخص الشامل للكتب والوحدات الدراسية",
+  "description": "منصة ذكية لتلخيص الكتب الدراسية واللغوية لكل الوحدات والدروس: الكلمات والمفردات، القراءة والفهم، والاستماع الصوتي التفاعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
