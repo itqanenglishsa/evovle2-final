@@ -1,5 +1,6 @@
 import React from 'react';
 import { Upload } from 'lucide-react';
+import logo from '../../logo.png';
 
 export type ActiveView = 'overview' | 'study' | 'vocabulary' | 'quiz' | 'leaks';
 
@@ -26,9 +27,14 @@ export const TopBar: React.FC<TopBarProps> = ({
         <button
           type="button"
           onClick={() => onNavigate('leaks')}
-          className="font-editorial text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0 cursor-pointer"
+          className="inline-flex items-center shrink-0 cursor-pointer"
+          aria-label="مِنهَج"
         >
-          مِنهَج
+          <img
+            src={logo}
+            alt="مِنهَج"
+            className="h-8 w-auto object-contain"
+          />
         </button>
 
         <nav
